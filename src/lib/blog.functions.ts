@@ -44,7 +44,7 @@ export async function listPublishedPosts() {
     const merged = [
       ...dbPosts,
       ...SEED_POSTS.filter((p) => !existingSlugs.has(p.slug)),
-    ];
+    ].slice(0, FALLBACK_COVERS.length);
 
     return { posts: merged, error: null as string | null };
   } catch {
