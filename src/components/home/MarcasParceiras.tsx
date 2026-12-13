@@ -56,8 +56,8 @@ const MARCAS = [
 ];
 
 export function MarcasParceiras() {
-  const sillHref = buildWhatsAppUrl(
-    "Olá! Vi no site que a Russo é vendedor autorizado SILL e gostaria de cotar produtos da marca."
+  const silHref = buildWhatsAppUrl(
+    "Olá! Vi no site que a Russo é vendedor autorizado SIL e gostaria de cotar produtos da marca."
   );
 
   const marqueeItems = [...MARCAS, ...MARCAS];
@@ -77,23 +77,23 @@ export function MarcasParceiras() {
           </p>
         </div>
 
-        {/* Destaque Vendedor Autorizado SILL */}
+        {/* Destaque Vendedor Autorizado SIL */}
         <div className="mt-8 overflow-hidden rounded-2xl border border-primary/30 bg-secondary p-6 text-secondary-foreground shadow-[var(--shadow-industrial)] sm:p-8">
           <div className="flex flex-col items-start justify-between gap-6 md:flex-row md:items-center">
             <div className="flex flex-col gap-4 sm:flex-row sm:items-center">
               <div className="flex h-20 w-36 shrink-0 items-center justify-center overflow-hidden rounded-xl bg-white p-2.5 shadow-sm">
                 <img
                   src="/uploads/marcas/sill.jpg"
-                  alt="SILL"
+                  alt="SIL"
                   className="h-full w-full object-contain"
                 />
               </div>
               <div>
                 <span className="inline-flex items-center gap-1.5 rounded-full bg-primary/20 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-primary">
-                  <Award className="h-3.5 w-3.5" /> Vendedor Autorizado SILL
+                  <Award className="h-3.5 w-3.5" /> Vendedor Autorizado SIL
                 </span>
                 <h3 className="mt-2 font-display text-xl font-black text-white sm:text-2xl">
-                  Linha completa SILL com procedência e suporte técnico
+                  Linha completa SIL com procedência e suporte técnico
                 </h3>
                 <p className="mt-1 max-w-xl text-sm text-white/70">
                   Consulte disponibilidade imediata no balcão ou solicite cotação para empresas, condomínios e obras.
@@ -102,12 +102,12 @@ export function MarcasParceiras() {
             </div>
 
             <WhatsAppLink
-              href={sillHref}
-              source="marcas_sill_autorizado"
+              href={silHref}
+              source="marcas_sil_autorizado"
               className="inline-flex h-11 shrink-0 items-center justify-center gap-2 rounded-lg bg-primary px-5 text-xs font-bold uppercase tracking-wider text-primary-foreground shadow-[var(--shadow-red-glow)] transition-transform hover:-translate-y-0.5"
             >
               <WhatsAppIcon className="h-4 w-4 shrink-0" />
-              Cotar linha SILL
+              Cotar linha SIL
             </WhatsAppLink>
           </div>
         </div>
