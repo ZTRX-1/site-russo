@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { X } from "lucide-react";
+import { ArrowUp, X } from "lucide-react";
 import { buildWhatsAppUrl } from "@/lib/constants";
 import { trackWhatsAppClick } from "@/lib/analytics";
 import { WhatsAppIcon } from "@/components/shared/WhatsAppIcon";
@@ -9,7 +9,7 @@ const PERFIS = [
   "Condomínio",
   "Eletricista",
   "Prestador de serviço",
-  "Uso em casa",
+  "Residencial / Pessoa Física",
 ];
 
 export function FloatingWhats() {
@@ -55,9 +55,14 @@ export function FloatingWhats() {
     const who = nome.trim();
     const text = lista.trim();
     const profileLabel = perfil || "Cliente";
+    const isResidencial = !perfil || perfil === "Residencial / Pessoa Física";
     const intro = who
-      ? `Olá! Meu nome é ${who} (${profileLabel}) e gostaria de um orçamento`
-      : `Olá! Sou ${profileLabel.toLowerCase()} e gostaria de um orçamento`;
+      ? isResidencial
+        ? `Olá! Meu nome é ${who} e gostaria de um orçamento`
+        : `Olá! Meu nome é ${who} (${profileLabel}) e gostaria de um orçamento`
+      : isResidencial
+        ? `Olá! Gostaria de solicitar um orçamento`
+        : `Olá! Sou ${profileLabel.toLowerCase()} e gostaria de um orçamento`;
     const msg = text
       ? `${intro} para os seguintes materiais:\n\n${text}`
       : `${intro}. Podem me ajudar?`;
@@ -202,6 +207,15 @@ export function FloatingWhats() {
           alt="Russinho - Orçamento Rápido"
           className="h-14 w-14 rounded-full object-cover"
         />
+      </button>
+
+      <button
+        type="button"
+        aria-label="Voltar ao topo"
+        onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+        className="flex h-10 w-10 items-center justify-center rounded-full border border-border bg-white/95 text-secondary shadow-md backdrop-blur-sm transition-transform hover:-translate-y-0.5 hover:bg-secondary hover:text-white"
+      >
+        <ArrowUp className="h-4 w-4" />
       </button>
     </div>
   );

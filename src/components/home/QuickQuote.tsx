@@ -56,9 +56,14 @@ export function QuickQuote() {
     const text = lista.trim();
     const who = nome.trim();
     const profileLabel = perfil || "Cliente";
+    const isResidencial = !perfil || perfil === "Uso em casa";
     const intro = who
-      ? `Olá! Meu nome é ${who} (${profileLabel}) e gostaria de um orçamento`
-      : `Olá! Sou ${profileLabel.toLowerCase()} e gostaria de um orçamento`;
+      ? isResidencial
+        ? `Olá! Meu nome é ${who} e gostaria de um orçamento`
+        : `Olá! Meu nome é ${who} (${profileLabel}) e gostaria de um orçamento`
+      : isResidencial
+        ? `Olá! Gostaria de solicitar um orçamento`
+        : `Olá! Sou ${profileLabel.toLowerCase()} e gostaria de um orçamento`;
     const msg = text
       ? `${intro} para os seguintes materiais:\n\n${text}`
       : `${intro}. Podem me ajudar?`;
