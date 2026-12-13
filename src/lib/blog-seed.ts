@@ -18,7 +18,7 @@ export const SEED_POSTS: SeedPost[] = [
     description:
       "Guia prático sobre bitolas de 1,5mm², 2,5mm², 4mm², 6mm² e 10mm² para iluminação, tomadas, chuveiros e ar-condicionado.",
     category: "Materiais Elétricos",
-    cover_url: "/uploads/cat-fios-tubos.png",
+    cover_url: "/uploads/blog/post-1.jpg",
     author_name: "Equipe Técnica Russo",
     published_at: "2026-12-10T10:00:00Z",
     content_html: `
@@ -41,7 +41,7 @@ export const SEED_POSTS: SeedPost[] = [
     description:
       "Saiba por que o disjuntor comum não protege contra choques elétricos e como o DR e o DPS completam a segurança da instalação.",
     category: "Materiais Elétricos",
-    cover_url: "/uploads/cat-disjuntores.png",
+    cover_url: "/uploads/blog/post-2.jpg",
     author_name: "Equipe Técnica Russo",
     published_at: "2026-12-08T10:00:00Z",
     content_html: `
@@ -61,7 +61,7 @@ export const SEED_POSTS: SeedPost[] = [
     description:
       "Veja como escolher refletores, lâmpadas tubulares e luminárias High Bay com o fluxo luminoso (lúmens) ideal para cada ambiente.",
     category: "Iluminação LED",
-    cover_url: "/uploads/cat-leds.png",
+    cover_url: "/uploads/blog/post-3.jpg",
     author_name: "Equipe Técnica Russo",
     published_at: "2026-12-05T10:00:00Z",
     content_html: `
@@ -82,7 +82,7 @@ export const SEED_POSTS: SeedPost[] = [
     description:
       "Itens essenciais que síndicos e zeladores devem inspecionar mensalmente para evitar apagões, multas e gastos emergenciais.",
     category: "Condomínios & Empresas",
-    cover_url: "/uploads/loja-expandida.png",
+    cover_url: "/uploads/blog/post-4.jpg",
     author_name: "Equipe Técnica Russo",
     published_at: "2026-12-02T10:00:00Z",
     content_html: `
@@ -127,7 +127,7 @@ export const SEED_POSTS: SeedPost[] = [
     description:
       "Conheça os equipamentos de proteção individual que não podem faltar para eletricistas, técnicos de manutenção e equipes prediais.",
     category: "Ferramentas & EPIs",
-    cover_url: "/uploads/cat-epis.png",
+    cover_url: "/uploads/blog/post-6.jpg",
     author_name: "Equipe Técnica Russo",
     published_at: "2026-11-24T10:00:00Z",
     content_html: `
@@ -147,7 +147,7 @@ export const SEED_POSTS: SeedPost[] = [
     description:
       "Diferenças entre tomadas de 10A e 20A, módulos USB e acabamentos das linhas PIAL Legrand e Alumbra.",
     category: "Materiais Elétricos",
-    cover_url: "/uploads/cat-acabamentos.png",
+    cover_url: "/uploads/blog/post-7.jpg",
     author_name: "Equipe Técnica Russo",
     published_at: "2026-11-20T10:00:00Z",
     content_html: `
@@ -166,7 +166,7 @@ export const SEED_POSTS: SeedPost[] = [
     description:
       "Por que nunca usar fita isolante comum ou plugue de tomada no chuveiro e qual conector utilizar.",
     category: "Materiais Elétricos",
-    cover_url: "/uploads/cat-acabamentos.png",
+    cover_url: "/uploads/blog/post-7.jpg",
     author_name: "Equipe Técnica Russo",
     published_at: "2026-11-15T10:00:00Z",
     content_html: `
@@ -185,7 +185,7 @@ export const SEED_POSTS: SeedPost[] = [
     description:
       "Saiba como empresas, construtoras e prestadores de serviço economizam tempo comprando com estoque local no Rio Pequeno.",
     category: "Condomínios & Empresas",
-    cover_url: "/uploads/loja-balcao.png",
+    cover_url: "/uploads/blog/post-9.jpg",
     author_name: "Equipe Técnica Russo",
     published_at: "2026-11-10T10:00:00Z",
     content_html: `
@@ -200,7 +200,7 @@ export const SEED_POSTS: SeedPost[] = [
     description:
       "Dicas para combinar painéis de embutir, trilhos eletrificados e arandelas externas com proteção IP65.",
     category: "Iluminação LED",
-    cover_url: "/uploads/cat-luminarias.png",
+    cover_url: "/uploads/blog/post-10.jpg",
     author_name: "Equipe Técnica Russo",
     published_at: "2026-11-05T10:00:00Z",
     content_html: `
@@ -215,7 +215,7 @@ export const SEED_POSTS: SeedPost[] = [
     description:
       "Entenda os tipos de sensor (sobrepor, embutir, teto 360°) e como configurar o tempo de acionamento ideal.",
     category: "Condomínios & Empresas",
-    cover_url: "/uploads/cat-leds.png",
+    cover_url: "/uploads/blog/post-11.jpg",
     author_name: "Equipe Técnica Russo",
     published_at: "2026-10-30T10:00:00Z",
     content_html: `
@@ -230,7 +230,7 @@ export const SEED_POSTS: SeedPost[] = [
     description:
       "Veja as diferenças de velocidade, blindagem e custo-benefício para infraestrutura de internet e câmeras.",
     category: "Materiais Elétricos",
-    cover_url: "/uploads/cat-fios-tubos.png",
+    cover_url: "/uploads/blog/post-12.jpg",
     author_name: "Equipe Técnica Russo",
     published_at: "2026-10-25T10:00:00Z",
     content_html: `
@@ -248,7 +248,7 @@ export const SEED_POSTS: SeedPost[] = [
     description:
       "Boas práticas de montagem com barramentos de neutro, terra, pente de fase e identificação de circuitos.",
     category: "Materiais Elétricos",
-    cover_url: "/uploads/cat-disjuntores.png",
+    cover_url: "/uploads/blog/post-13.jpg",
     author_name: "Equipe Técnica Russo",
     published_at: "2026-10-20T10:00:00Z",
     content_html: `
@@ -263,7 +263,7 @@ export const SEED_POSTS: SeedPost[] = [
     description:
       "Guia rápido de ferragens para fixar quadros, luminárias, suportes e prateleiras sem risco de soltar.",
     category: "Ferramentas & EPIs",
-    cover_url: "/uploads/loja-expandida.png",
+    cover_url: "/uploads/blog/post-14.jpg",
     author_name: "Equipe Técnica Russo",
     published_at: "2026-10-15T10:00:00Z",
     content_html: `
@@ -282,7 +282,7 @@ export const SEED_POSTS: SeedPost[] = [
     description:
       "Economize tempo, evite compras erradas e retire seus materiais na Av. Escola Politécnica, 2850 com estacionamento próprio.",
     category: "Condomínios & Empresas",
-    cover_url: "/uploads/equipe-russo.png",
+    cover_url: "/uploads/blog/post-15.jpg",
     author_name: "Equipe Técnica Russo",
     published_at: "2026-10-10T10:00:00Z",
     content_html: `
