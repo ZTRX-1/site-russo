@@ -143,7 +143,7 @@ export const SEED_POSTS: SeedPost[] = [
     description:
       "Por que nunca usar fita isolante comum ou plugue de tomada no chuveiro e qual conector utilizar.",
     category: "Materiais Elétricos",
-    cover_url: "/uploads/blog/post-7.jpg",
+    cover_url: "/uploads/blog/post-8.jpg",
     author_name: "Equipe Técnica Russo",
     published_at: "2026-11-15T10:00:00Z",
     content_html: `
