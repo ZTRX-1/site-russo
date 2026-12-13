@@ -2,15 +2,18 @@ import { supabase } from "@/integrations/supabase/client";
 import { SEED_POSTS } from "./blog-seed";
 
 const FALLBACK_COVERS = [
-  "/uploads/cat-fios-tubos.png",
-  "/uploads/cat-disjuntores.png",
-  "/uploads/cat-leds.png",
-  "/uploads/cat-ferramentas.png",
-  "/uploads/loja-expandida.png",
+  "/uploads/blog/post-1.jpg",
+  "/uploads/blog/post-2.jpg",
+  "/uploads/blog/post-3.jpg",
+  "/uploads/blog/post-4.jpg",
+  "/uploads/blog/post-6.jpg",
+  "/uploads/blog/post-7.jpg",
+  "/uploads/blog/post-9.jpg",
+  "/uploads/blog/post-10.jpg",
 ];
 
 function sanitizeCoverUrl(url: string | null | undefined, index: number): string {
-  if (!url || !url.startsWith("/uploads/")) {
+  if (!url || !url.startsWith("/uploads/blog/")) {
     return FALLBACK_COVERS[index % FALLBACK_COVERS.length];
   }
   return url;
