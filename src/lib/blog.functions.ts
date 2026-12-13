@@ -26,30 +26,7 @@ function sanitizeCoverUrl(url: string | null | undefined, index: number): string
 }
 
 export async function listPublishedPosts() {
-  try {
-    const { data, error } = await supabase
-      .from("posts")
-      .select("id, slug, title, description, category, cover_url, author_name, published_at")
-      .eq("status", "published")
-      .order("published_at", { ascending: false });
-
-    const dbPosts = !error && data
-      ? data.map((p, idx) => ({
-          ...p,
-          cover_url: sanitizeCoverUrl(p.cover_url, idx),
-        }))
-      : [];
-
-    const existingSlugs = new Set(dbPosts.map((p) => p.slug));
-    const merged = [
-      ...dbPosts,
-      ...SEED_POSTS.filter((p) => !existingSlugs.has(p.slug)),
-    ].slice(0, FALLBACK_COVERS.length);
-
-    return { posts: merged, error: null as string | null };
-  } catch {
-    return { posts: SEED_POSTS, error: null as string | null };
-  }
+  return { posts: SEED_POSTS, error: null as string | null };
 }
 
 export async function getPublishedPost(input: { slug: string } | { data: { slug: string } }) {
