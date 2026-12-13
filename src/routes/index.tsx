@@ -7,7 +7,7 @@ import { MobileCtaBar } from "@/components/layout/MobileCtaBar";
 import { FloatingWhats } from "@/components/shared/FloatingWhats";
 
 import { Hero } from "@/components/home/Hero";
-import { ClientesParceiros } from "@/components/home/ClientesParceiros";
+import { MarcasParceiras } from "@/components/home/MarcasParceiras";
 import { QuickQuote } from "@/components/home/QuickQuote";
 import { Categorias } from "@/components/home/Categorias";
 import { Diferenciais } from "@/components/home/Diferenciais";
@@ -172,7 +172,7 @@ function Index() {
       <Header />
       <main>
         <Hero />
-        <ClientesParceiros />
+        <MarcasParceiras />
         <QuickQuote />
         <Categorias />
         <Diferenciais />

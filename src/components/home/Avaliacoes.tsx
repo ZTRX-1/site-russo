@@ -46,12 +46,11 @@ export function Avaliacoes() {
             </a>
           </div>
           <div className="min-w-0">
-            {/* Mobile: carrossel horizontal com snap. Desktop: grid. */}
-            <div className="-mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-2 sm:mx-0 sm:grid sm:snap-none sm:grid-cols-2 sm:gap-5 sm:overflow-visible sm:px-0 sm:pb-0 lg:grid-cols-3">
+            <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3 lg:gap-5">
               {REVIEWS.map((r) => (
                 <figure
                   key={r.name}
-                  className="flex h-full min-w-[85%] shrink-0 snap-center flex-col rounded-2xl border border-border bg-card p-5 shadow-[var(--shadow-card)] sm:min-w-0 sm:shrink sm:snap-align-none sm:p-6"
+                  className="flex h-full flex-col rounded-2xl border border-border bg-card p-5 shadow-[var(--shadow-card)] sm:p-6"
                 >
                   <div className="flex gap-0.5">
                     {Array.from({ length: 5 }).map((_, i) => (
@@ -68,9 +67,6 @@ export function Avaliacoes() {
                 </figure>
               ))}
             </div>
-            <p className="mt-2 text-center text-[10px] uppercase tracking-widest text-muted-foreground/70 sm:hidden">
-              Arraste para o lado →
-            </p>
           </div>
         </div>
       </div>

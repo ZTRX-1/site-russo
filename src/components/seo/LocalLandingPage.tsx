@@ -25,7 +25,7 @@ import {
   WHATSAPP_URL,
   WHATSAPP_URL_ESPECIALISTA,
 } from "@/lib/constants";
-import fachada from "/uploads/fachada-russo.jpg";
+import fachada from "/uploads/fachada-2.png";
 
 export interface FaqItem {
   q: string;

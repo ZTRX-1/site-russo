@@ -1,6 +1,9 @@
-import { Building2, Home, Wrench, HardHat, Hammer, ArrowRight } from "lucide-react";
+import { useState } from "react";
+import { Building2, Home, Wrench, HardHat, Hammer, ArrowRight, ClipboardList } from "lucide-react";
 import { WhatsAppIcon } from "@/components/shared/WhatsAppIcon";
+import { trackWhatsAppClick } from "@/lib/analytics";
 import {
+  buildWhatsAppUrl,
   WHATSAPP_URL_EMPRESA,
   WHATSAPP_URL_CONDOMINIO,
   WHATSAPP_URL_CONSUMIDOR,
@@ -44,6 +47,26 @@ const OPCOES = [
 ];
 
 export function QuickQuote() {
+  const [perfil, setPerfil] = useState("");
+  const [nome, setNome] = useState("");
+  const [lista, setLista] = useState("");
+
+  const handleSendList = (e: React.FormEvent) => {
+    e.preventDefault();
+    const text = lista.trim();
+    const who = nome.trim();
+    const profileLabel = perfil || "Cliente";
+    const intro = who
+      ? `Olá! Meu nome é ${who} (${profileLabel}) e gostaria de um orçamento`
+      : `Olá! Sou ${profileLabel.toLowerCase()} e gostaria de um orçamento`;
+    const msg = text
+      ? `${intro} para os seguintes materiais:\n\n${text}`
+      : `${intro}. Podem me ajudar?`;
+    const url = buildWhatsAppUrl(msg);
+    trackWhatsAppClick("quick_quote_lista", { href: url, perfil: profileLabel });
+    window.open(url, "_blank", "noopener,noreferrer");
+  };
+
   return (
     <section
       id="solicitar-orcamento"
@@ -74,6 +97,7 @@ export function QuickQuote() {
               href={href}
               target="_blank"
               rel="noopener noreferrer"
+              onClick={() => trackWhatsAppClick(`quick_quote_${label.toLowerCase()}`, { href })}
               className={`group relative flex h-full flex-col overflow-hidden rounded-2xl border p-6 backdrop-blur-sm transition-all duration-300 hover:-translate-y-1.5 ${
                 highlight
                   ? "border-primary/40 bg-gradient-to-br from-primary/[0.12] to-white/[0.02] hover:border-primary hover:shadow-[0_20px_60px_-15px] hover:shadow-primary/30"
@@ -104,6 +128,68 @@ export function QuickQuote() {
             </a>
           ))}
         </div>
+
+        {/* Lista rápida de orçamento (CRO) */}
+        <form
+          onSubmit={handleSendList}
+          className="mt-8 rounded-2xl border border-white/15 bg-black/25 p-5 backdrop-blur-sm sm:p-6"
+        >
+          <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+            <div className="flex items-center gap-3">
+              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-primary/20 text-primary">
+                <ClipboardList className="h-5 w-5" />
+              </span>
+              <div>
+                <p className="font-display text-lg font-bold text-white">
+                  Já tem a lista de materiais pronta?
+                </p>
+                <p className="mt-1 text-xs leading-relaxed text-white/70">
+                  Preencha abaixo e clique em <strong className="text-white">Enviar lista</strong> — abrimos o WhatsApp com seu pedido organizado para nossa equipe cotar mais rápido.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div className="mt-4 grid grid-cols-1 gap-3 md:grid-cols-12">
+            <select
+              value={perfil}
+              onChange={(e) => setPerfil(e.target.value)}
+              aria-label="Seu perfil"
+              className="h-11 w-full rounded-lg border border-white/15 bg-secondary px-3 text-sm font-medium text-white focus:border-primary focus:outline-none md:col-span-3"
+            >
+              <option value="">Selecione seu perfil...</option>
+              {OPCOES.map((o) => (
+                <option key={o.label} value={o.label}>
+                  {o.label}
+                </option>
+              ))}
+            </select>
+
+            <input
+              type="text"
+              value={nome}
+              onChange={(e) => setNome(e.target.value)}
+              placeholder="Seu nome, empresa ou condomínio"
+              className="h-11 w-full rounded-lg border border-white/15 bg-white/5 px-4 text-sm text-white placeholder:text-white/40 focus:border-primary focus:outline-none md:col-span-3"
+            />
+
+            <input
+              type="text"
+              value={lista}
+              onChange={(e) => setLista(e.target.value)}
+              placeholder="Ex: 100m cabo 2,5mm, 4 disjuntores 20A..."
+              className="h-11 w-full rounded-lg border border-white/15 bg-white/5 px-4 text-sm text-white placeholder:text-white/40 focus:border-primary focus:outline-none md:col-span-4"
+            />
+
+            <button
+              type="submit"
+              className="inline-flex h-11 w-full items-center justify-center gap-2 rounded-lg bg-primary px-5 text-xs font-bold uppercase tracking-wider text-primary-foreground shadow-[var(--shadow-red-glow)] transition-transform hover:-translate-y-0.5 md:col-span-2"
+            >
+              <WhatsAppIcon className="h-4 w-4 shrink-0" />
+              Enviar lista
+            </button>
+          </div>
+        </form>
 
         <p className="mt-8 text-center text-xs uppercase tracking-widest text-white/40">
           Atendimento humano, loja física no Rio Pequeno e fácil acesso para toda a Zona Oeste de São Paulo

@@ -1,6 +1,7 @@
 import { Phone, MapPin, Clock } from "lucide-react";
 import { CtaButton } from "@/components/ui/CtaButton";
 import { WHATSAPP_URL, PHONE_DISPLAY, MOBILE_DISPLAY } from "@/lib/constants";
+import { trackWhatsAppClick } from "@/lib/analytics";
 
 export function Contato() {
   return (
@@ -24,6 +25,7 @@ export function Contato() {
             target="_blank"
             rel="noopener noreferrer"
             variant="primary"
+            onClick={() => trackWhatsAppClick("contato_whatsapp", { href: WHATSAPP_URL })}
           >
             Enviar mensagem no WhatsApp
           </CtaButton>

@@ -19,12 +19,24 @@ const PILLARS = [
 
 const FOTOS_LOJA = [
   {
-    src: lojaInterior,
-    alt: "Interior da loja Russo Elétrica com materiais organizados",
+    src: "/uploads/loja-expandida.png",
+    alt: "Visão ampla do estoque e corredores da Russo Elétrica e Ferragens",
   },
   {
-    src: fachada,
-    alt: "Fachada da Russo Elétrica e Ferragens na Avenida Escola Politécnica",
+    src: "/uploads/equipe-russo.png",
+    alt: "Equipe da Russo Elétrica e Ferragens pronta para atender no balcão",
+  },
+  {
+    src: "/uploads/loja-balcao.png",
+    alt: "Balcão de atendimento técnico da Russo Elétrica e Ferragens",
+  },
+  {
+    src: "/uploads/cat-fios-tubos.png",
+    alt: "Estoque de fios, cabos e eletrodutos na loja",
+  },
+  {
+    src: "/uploads/cat-leds.png",
+    alt: "Variedade de lâmpadas e iluminação LED em estoque",
   },
 ];
 
@@ -70,7 +82,7 @@ export function Sobre() {
                         height={896}
                         loading="lazy"
                         decoding="async"
-                        className="h-full w-full object-cover object-center"
+                        className="h-full w-full scale-[1.08] object-cover object-center"
                       />
                     </div>
                   </CarouselItem>
