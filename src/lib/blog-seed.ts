@@ -28,7 +28,7 @@ export const SEED_POSTS: SeedPost[] = [
         <li><strong>1,5 mm²:</strong> Circuitos de iluminação (lâmpadas LED e luminárias).</li>
         <li><strong>2,5 mm²:</strong> Tomadas de uso geral (TUGs) em salas, quartos e escritórios.</li>
         <li><strong>4,0 mm²:</strong> Tomadas de uso específico (TUEs) como micro-ondas, lava-louças e ar-condicionado.</li>
-        <li><strong>6,0 mm² ou 10,0 mm²:</strong> Chuveiros elétricos e torneiras elétricas de alta potência (conforme distância do quadro e tensão 127V/220V).</li>
+        <li><strong>6,0 mm² ou 10,0 mm²:</strong> Chuveiros elétricos e torneiras elétricas de alta potência (conforme distância do quadro e tensão 127V ou 220V).</li>
       </ul>
       <h2>Por que exigir cabos certificados?</h2>
       <p>Na Russo Elétrica e Ferragens trabalhamos com marcas certificadas como <strong>SIL</strong> e <strong>Cobrecom</strong>, garantindo cobre puro e isolação antichama conforme a NBR 5410.</p>
@@ -95,29 +95,6 @@ export const SEED_POSTS: SeedPost[] = [
         <li>Estoque mínimo de lâmpadas LED, disjuntores e fitas isolantes para reposição rápida.</li>
       </ul>
       <p>Na Russo atendemos condomínios da Zona Oeste com emissão de Nota Fiscal e reposição rápida.</p>
-    `,
-  },
-  {
-    id: "seed-5",
-    slug: "ferramentas-indispensaveis-para-eletricista-profissional",
-    title: "7 ferramentas indispensáveis na mala do eletricista profissional",
-    description:
-      "Do alicate amperímetro ao decapador automático: confira os equipamentos que aumentam sua produtividade e segurança em campo.",
-    category: "Ferramentas & EPIs",
-    cover_url: "/uploads/cat-ferramentas.png",
-    author_name: "Equipe Técnica Russo",
-    published_at: "2026-11-28T10:00:00Z",
-    content_html: `
-      <p>Ter ferramentas isoladas (1000V) e instrumentos de medição confiáveis faz toda a diferença na entrega de um serviço limpo e seguro.</p>
-      <ol>
-        <li>Alicate amperímetro digital True RMS.</li>
-        <li>Alicate universal e alicate de corte diagonal isolados 1000V.</li>
-        <li>Jogo de chaves de fenda e Phillips isoladas.</li>
-        <li>Decapador de fios automático.</li>
-        <li>Detector de tensão sem contato (caneta teste).</li>
-        <li>Passa-fio com alma de aço para eletrodutos.</li>
-        <li>Trena e nível de mão para alinhamento de caixas e luminárias.</li>
-      </ol>
     `,
   },
   {
