@@ -8,8 +8,14 @@ const FALLBACK_COVERS = [
   "/uploads/blog/post-4.jpg",
   "/uploads/blog/post-6.jpg",
   "/uploads/blog/post-7.jpg",
+  "/uploads/blog/post-8.jpg",
   "/uploads/blog/post-9.jpg",
   "/uploads/blog/post-10.jpg",
+  "/uploads/blog/post-11.jpg",
+  "/uploads/blog/post-12.jpg",
+  "/uploads/blog/post-13.jpg",
+  "/uploads/blog/post-14.jpg",
+  "/uploads/blog/post-15.jpg",
 ];
 
 function sanitizeCoverUrl(url: string | null | undefined, index: number): string {
